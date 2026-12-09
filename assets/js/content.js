@@ -7,7 +7,7 @@ window.SOURCES = {
   doc_sport: { zh: 'https://support.unitree.com/home/zh/A2_SDK_Development_Guide/wheeled_sport_client_interface', en: 'https://support.unitree.com/home/en/A2_SDK_Development_Guide/wheeled_sport_client_interface', label: { zh: '轮足运动接口', en: 'Wheeled sport API' } },
   doc_odom:  { zh: 'https://support.unitree.com/home/zh/A2_SDK_Development_Guide/state_estimator', en: 'https://support.unitree.com/home/en/A2_SDK_Development_Guide/state_estimator', label: { zh: '里程计接口', en: 'Odometry API' } },
   doc_lidar: { zh: 'https://support.unitree.com/home/zh/A2_SDK_Development_Guide/lidar_service_interface', en: 'https://support.unitree.com/home/en/A2_SDK_Development_Guide/lidar_service_interface', label: { zh: '雷达接口', en: 'LiDAR API' } },
-  doc_slam:  { zh: 'https://support.unitree.com/home/zh/A2_SDK_Development_Guide/slam_and_navigation_service_interface', en: 'https://support.unitree.com/home/en/A2_SDK_Development_Guide/slam_and_navigation_service_interface', label: { zh: '充电板', en: 'Charging pad' } },
+  site_pad:  { zh: 'https://www.unitree.com/cn/A2/ChargingDock', en: 'https://www.unitree.com/A2/ChargingDock', label: { zh: '官网 充电桩', en: 'Charging dock page' } },
   doc_dev2:  { zh: 'https://support.unitree.com/home/zh/A2_SDK_Development_Guide/get_sdk', en: 'https://support.unitree.com/home/en/A2_SDK_Development_Guide/get_sdk', label: { zh: 'SDK 与模型下载', en: 'SDK & model downloads' } },
   gh_sdk2:   { zh: 'https://github.com/unitreerobotics/unitree_sdk2', en: 'https://github.com/unitreerobotics/unitree_sdk2', label: { zh: 'GitHub SDK2', en: 'GitHub SDK2' } },
   fcc_eas:   { zh: 'https://apps.fcc.gov/oetcf/eas/reports/GenericSearch.cfm', en: 'https://apps.fcc.gov/oetcf/eas/reports/GenericSearch.cfm', label: { zh: 'FCC 授权查询', en: 'FCC authorization search' } }
@@ -38,6 +38,7 @@ window.UI = {
       { t: '轮足', d: '190 mm 轮胎 · 30 cm 台阶', card: 'road' }
     ],
     s3k: '03', s3t: '一单外卖的全过程', s3s: '从派单到送达，再到回去补能。',
+    simTag: '仿真演示 · Isaac Sim', simT: '在仿真校园里跑一遍', simS: '在 NVIDIA Isaac Sim 里搭建的校园场景：机器狗背着餐箱沿规划路线走过人行道、斑马线和台阶，经过行人区域，最后停在指定位置。仅为仿真示意，不是实机拍摄。',
     play: '播放', pause: '暂停', prev: '上一步', next: '下一步',
     who: '谁来做', how: '关键能力',
     mapLabels: { charge: '充电间', canteen: '食堂取餐点', sidewalk: '人行道', curb: '路沿', steps: '台阶', grass: '草地', rain: '雨天 · IP56', dorm: '宿舍楼', cloud: '贵方调度中心' },
@@ -99,6 +100,7 @@ window.UI = {
       { t: 'Wheel-legs', d: '190 mm wheels · 30 cm steps', card: 'road' }
     ],
     s3k: '03', s3t: 'One order, start to finish', s3s: 'From dispatch to hand-over, and back to recharge.',
+    simTag: 'Simulation · Isaac Sim', simT: 'A run through a simulated campus', simS: 'A campus scene built in NVIDIA Isaac Sim: the robot carries a food box along a planned route across sidewalks, a crosswalk and steps, past pedestrians, and stops at its designated spot. Simulation only, not real-robot footage.',
     play: 'Play', pause: 'Pause', prev: 'Back', next: 'Next',
     who: 'Who', how: 'Key capability',
     mapLabels: { charge: 'Charging room', canteen: 'Canteen pick-up', sidewalk: 'Sidewalk', curb: 'Kerb', steps: 'Steps', grass: 'Lawn', rain: 'Rain · IP56', dorm: 'Dormitory', cloud: 'Your dispatch centre' },
@@ -163,7 +165,7 @@ window.NEEDS = [
       { zh: '腹部触点，充电板自助充电', en: 'Belly contacts for charging-pad self-charging' }
     ],
     plan: { zh: '一次充满约跑 5–7 单；换电或充电板补能，跑满 8 小时。', en: 'About 5–7 orders per charge; swaps or pad charging cover the 8-hour day.' },
-    src: ['site_a2w', 'doc_slam']
+    src: ['site_a2w', 'site_pad']
   },
   {
     id: 'road', no: '3', img: ['road', 'grass'],

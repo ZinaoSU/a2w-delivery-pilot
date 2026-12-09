@@ -325,4 +325,13 @@
   renderAll();
   lazy($('#dogViewer'), initDog);
   lazy($('#padViewer'), initPad);
+
+  // 仿真视频：进入视口才播放，离开就暂停
+  var sim = $('#simVid');
+  if (sim && 'IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) {
+      if (es[0].isIntersecting) { var p = sim.play(); if (p && p.catch) p.catch(function () {}); }
+      else sim.pause();
+    }, { threshold: 0.35 }).observe(sim);
+  }
 })();
